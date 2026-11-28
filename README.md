@@ -65,14 +65,3 @@ Framework agent that calls its tools. `CAMPUSMESH_LLM=off` forces rules.
 | **3 Agent teamwork** | Allowlist + checked callers; hop limits and deadlines; send only what the task needs | `CampusRegistry` allowlists; `MeshAuth` bearer tokens checked by every agent (Registrar's `release-finance-hold` accepts only Finance; Bank accepts only Finance); `Mesh.MaxHops = 3`; 30 s deadline per task; `CaseData` carries case ID, student ref, skill, hop count only. The Bank never receives a student ID |
 | **4 Runtime** | Replies are data, not orders; stream progress, work in parallel; cache | `ReplyGuard` drops instruction-like sentences from agent replies; translation prompt treats replies as data; `MeshClient` uses SSE streaming and surfaces progress; `Task.WhenAll` for multi-skill messages; `AnswerCache` for public answers |
 | **5 Handoff** | Distress goes straight to people; staff get the full task history | `Safety` runs before everything; `Handoff.ToCounselor` (summary, language, channel) and `Handoff.ToStaff` (full A2A task history) on rejected/failed tasks or unavailable agents |
-
-## Demo shortcuts (what production would use instead)
-
-| Here | Production |
-|---|---|
-| Static bearer tokens in `MeshAuth` | OAuth 2 client credentials (Keycloak / Entra ID) + mTLS, signed Agent Cards (`AgentCard.Signatures`) |
-| Console OTP / env var | Twilio Verify (or similar) through the CPaaS gateway |
-| Web chat page | CPaaS channels: WhatsApp Cloud API, SMS, voice (speech-to-text) |
-| JSON files, in-memory state, `InMemoryTaskStore` | Student information system / finance system via MCP servers; persistent task store |
-| `handoff-queue.jsonl` | Ticketing (Zendesk) / Microsoft Teams |
-| Keyword wellbeing check | Keyword list **plus** a classifier, reviewed by counseling staff |
