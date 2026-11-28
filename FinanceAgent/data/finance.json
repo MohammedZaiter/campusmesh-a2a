@@ -1,0 +1,11 @@
+{
+  "owner": "Finance office",
+  "term": "Fall 2026",
+  "validUntil": "2027-01-31",
+  "currency": "USD",
+  "planInstallments": 3,
+  "balances": {
+    "S1001": 450.00,
+    "S1002": 0
+  }
+}

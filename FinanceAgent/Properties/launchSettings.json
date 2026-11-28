@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "FinanceAgent": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:63498;http://localhost:63502"
+    }
+  }
+}

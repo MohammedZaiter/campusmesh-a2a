@@ -1,0 +1,13 @@
+{
+  "owner": "Registrar's office",
+  "term": "Fall 2026",
+  "validUntil": "2027-01-31",
+  "calendar": {
+    "registrationOpens": "2026-12-01",
+    "addDropDeadline": "2027-01-22"
+  },
+  "students": {
+    "S1001": { "holds": [ { "type": "finance", "reason": "Unpaid tuition balance" } ] },
+    "S1002": { "holds": [] }
+  }
+}

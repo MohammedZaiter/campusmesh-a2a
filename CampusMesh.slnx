@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="BankAgent/BankAgent.csproj" />
+  <Project Path="CampusMesh.Shared/CampusMesh.Shared.csproj" />
+  <Project Path="Concierge/Concierge.csproj" />
+  <Project Path="FinanceAgent/FinanceAgent.csproj" />
+  <Project Path="ITHelpdeskAgent/ITHelpdeskAgent.csproj" />
+  <Project Path="RegistrarAgent/RegistrarAgent.csproj" />
+</Solution>
